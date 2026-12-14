@@ -1,7 +1,6 @@
 # Cross-study generalization of receptivity models
 
-Reference implementation for **"Evaluating Cross-Study Generalization of Receptivity Models
-for Just-in-Time Adaptive Interventions"**.
+Reference implementation for **[Evaluating Cross-Study Generalization of Receptivity Models for Just-in-Time Adaptive Interventions](https://doi.org/10.1145/3831652)** (*Proc. ACM Interact. Mob. Wearable Ubiquitous Technol. [IMWUT]*, Vol. 10, No. 3, Article 142, September 2026).
 
 The repository contains the six model families reported in the paper, the two evaluation
 protocols (within-study and cross-study), and a synthetic data generator so the whole
