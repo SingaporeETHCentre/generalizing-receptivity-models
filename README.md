@@ -1,7 +1,6 @@
 # Cross-study generalization of receptivity models
 
-Reference implementation for **"Evaluating Cross-Study Generalization of Receptivity Models
-for Just-in-Time Adaptive Interventions"**.
+Reference implementation for **[Evaluating Cross-Study Generalization of Receptivity Models for Just-in-Time Adaptive Interventions](https://doi.org/10.1145/3831652)** (*Proc. ACM Interact. Mob. Wearable Ubiquitous Technol. [IMWUT]*, Vol. 10, No. 3, Article 142, September 2026).
 
 The repository contains the six model families reported in the paper, the two evaluation
 protocols (within-study and cross-study), and a synthetic data generator so the whole
@@ -228,6 +227,20 @@ deprecation warning on 1.8 and newer.
 ## Citation
 
 ```bibtex
-will be added soon
+@article{negi2026evaluating,
+  author     = {Negi, Samarth and Keller, Roman and Mair, Jacqueline L. and Kleim, Birgit and Allemand, Mathias and von Wangenheim, Florian and Kowatsch, Tobias and Mishra, Varun},
+  title      = {Evaluating Cross-Study Generalization of Receptivity Models for Just-in-Time Adaptive Interventions},
+  journal    = {Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies (IMWUT)},
+  year       = {2026},
+  issue_date = {September 2026},
+  publisher  = {Association for Computing Machinery},
+  address    = {New York, NY, USA},
+  volume     = {10},
+  number     = {3},
+  articleno  = {142},
+  numpages   = {29},
+  month      = sep,
+  url        = {https://doi.org/10.1145/3831652},
+  doi        = {10.1145/3831652}
 }
 ```
